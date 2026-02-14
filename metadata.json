@@ -1,0 +1,8 @@
+{
+  "name": "Copy of GM AI BOT Dashboard",
+  "description": "A sophisticated Telegram-style AI bot interface powered by Gemini 3.0 Flash, featuring image recognition, voice processing, and multilingual support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
